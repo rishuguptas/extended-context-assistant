@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "5cc06b53-e3ff-4a7c-94be-3b387bcb7de5",
+      "timestamp": "2026-01-19T03:28:18.474581",
+      "content": "budget: 5k",
+      "provenance": "Triggering rule check",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "budget"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "b2d2bbf4-3dc1-4865-8dd0-ec9231b79a23",
+      "timestamp": "2026-01-19T03:28:18.475217",
+      "content": "preference:style: minimalist",
+      "provenance": "Triggering rule check",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "preference:style"
+      },
+      "scope": "global"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "d1c812ba-fc9d-4ba9-a5e0-a2d1157341fd",
+      "timestamp": "2026-01-19T03:09:57.601760",
+      "content": "preference:homestay",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "preference"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "554bb861-9634-4dd3-ae08-c31ed8e34e87",
+      "timestamp": "2026-01-19T03:11:36.313503",
+      "content": "project:domain: tourism",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "general"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "85f76343-e1ae-4b82-9995-87d10c944092",
+      "timestamp": "2026-01-19T03:11:36.315350",
+      "content": "user:expertise: family planning",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "general"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "80cff0a8-8e40-4238-9a4f-dc29854d062c",
+      "timestamp": "2026-01-19T03:11:36.316876",
+      "content": "preference:framework: homestay",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "preference:framework"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "66cf8328-d355-4e1e-a391-ad1ac267135d",
+      "timestamp": "2026-01-20T13:34:44.446336",
+      "content": "budget: 5000 rupees",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "budget"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "13bca930-e733-46e7-a6fd-7f8c7f7ee9f4",
+      "timestamp": "2026-01-20T13:34:44.447734",
+      "content": "family_size: 4",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "family_size"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "de5027f7-4202-4d3b-b434-233bf9385a0c",
+      "timestamp": "2026-01-20T13:34:44.448154",
+      "content": "kids_ages: 5 and 10",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "kids_ages"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "b2a9670e-d66f-4c33-98e5-29ad0dab26c4",
+      "timestamp": "2026-01-20T13:34:44.448529",
+      "content": "city: Manali",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "city"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "1d0224ce-a7db-4a2b-9827-d3b0eb560660",
+      "timestamp": "2026-01-20T13:34:44.449674",
+      "content": "dates: 24-26 January",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "verified",
+      "metadata": {
+        "class": "dates"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "5936bf79-73b5-450d-9bc6-848c29a468bd",
+      "timestamp": "2026-01-20T13:34:44.450448",
+      "content": "preference:accommodation_type: homestays",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "preference:accommodation_type"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "db3792c8-e53f-4603-a769-e849544f5422",
+      "timestamp": "2026-01-20T13:34:44.451714",
+      "content": "preference:style: quaint",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "preference:style"
+      },
+      "scope": "global"
+    }
+  ]
+}

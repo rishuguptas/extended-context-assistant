@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "0f6ad416-32a0-4f9f-9e51-773f9a110b18",
+      "timestamp": "2026-01-29T17:46:14.314069",
+      "content": "# API Specification",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {
+        "source": "test_docs/api_spec.md",
+        "chunk_id": 0,
+        "type": "DocumentIndex"
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "91771181-02a5-475f-9d11-aab101f459c2",
+      "timestamp": "2026-01-29T17:46:14.314102",
+      "content": "The endpoint is /v1/status.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {
+        "source": "test_docs/api_spec.md",
+        "chunk_id": 1,
+        "type": "DocumentIndex"
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "034e741a-485a-41f2-95d6-19390d900f7e",
+      "timestamp": "2026-01-29T17:46:14.314118",
+      "content": "It requires a Bearer token.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {
+        "source": "test_docs/api_spec.md",
+        "chunk_id": 2,
+        "type": "DocumentIndex"
+      },
+      "confidence": 1.0
+    }
+  ]
+}

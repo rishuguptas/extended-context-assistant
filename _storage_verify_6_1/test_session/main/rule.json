@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "d2463626-a83a-4fac-9a45-436711c37876",
+      "timestamp": "2026-01-15T14:07:50.516930",
+      "content": ": Do not use paid APIs",
+      "provenance": "My rule is: Do not use paid APIs",
+      "verification_status": "verified",
+      "metadata": {},
+      "scope": "global"
+    }
+  ]
+}

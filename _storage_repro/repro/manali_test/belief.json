@@ -1,0 +1,245 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "f6b47f52-eafe-4bb8-9f4a-5368f57e0edf",
+      "timestamp": "2026-01-30T03:40:52.169490",
+      "content": "Homestays in Manali: 23",
+      "provenance": "https://us.trip.com/hotels/homestays/city/in/manali.html",
+      "verification_status": "tentative",
+      "metadata": {},
+      "confidence": 1.0
+    },
+    {
+      "id": "27440b40-5828-4288-9ab2-48c7af4cb752",
+      "timestamp": "2026-01-30T03:40:52.176970",
+      "content": "Number of Reviews for Homestays in Manali: 165",
+      "provenance": "https://us.trip.com/hotels/homestays/city/in/manali.html",
+      "verification_status": "tentative",
+      "metadata": {},
+      "confidence": 1.0
+    },
+    {
+      "id": "f97fd851-53fe-4704-95c5-f91610b56a8b",
+      "timestamp": "2026-01-30T03:40:52.178014",
+      "content": "Weekend Avg. Price for Homestays in Manali: $33",
+      "provenance": "https://us.trip.com/hotels/homestays/city/in/manali.html",
+      "verification_status": "tentative",
+      "metadata": {},
+      "confidence": 1.0
+    },
+    {
+      "id": "2562ab2f-535a-4858-809f-bb754163ac00",
+      "timestamp": "2026-01-30T03:40:52.178864",
+      "content": "Weekday Avg. Price for Homestays in Manali: $32",
+      "provenance": "https://us.trip.com/hotels/homestays/city/in/manali.html",
+      "verification_status": "tentative",
+      "metadata": {},
+      "confidence": 1.0
+    },
+    {
+      "id": "cfb189db-38cb-4481-9b58-6af8095fe01b",
+      "timestamp": "2026-01-30T03:41:48.365616",
+      "content": "ShivAdya Resort: 15-bedroom boutique resort",
+      "provenance": "https://www.cntraveller.in/story/manali-homestays-luxury-resorts-stay-getaways-himachal-pradesh/",
+      "verification_status": "conflict",
+      "metadata": {
+        "conflicts": [
+          {
+            "entity": "Homestays in Manali",
+            "new_value": "15-bedroom boutique resort",
+            "belief_value": "23",
+            "resolution_needed": false
+          },
+          {
+            "entity": "Number of Reviews for Homestays in Manali",
+            "new_value": null,
+            "belief_value": "165",
+            "resolution_needed": true
+          },
+          {
+            "entity": "Weekend Avg. Price for Homestays in Manali",
+            "new_value": "$33",
+            "belief_value": "$33",
+            "resolution_needed": false
+          },
+          {
+            "entity": "Weekday Avg. Price for Homestays in Manali",
+            "new_value": "$32",
+            "belief_value": "$32",
+            "resolution_needed": false
+          }
+        ]
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "dedd05a9-db56-4f73-942d-15ae352504c2",
+      "timestamp": "2026-01-30T03:41:54.414588",
+      "content": "ShivAdya Resort: Karjan village",
+      "provenance": "https://www.cntraveller.in/story/manali-homestays-luxury-resorts-stay-getaways-himachal-pradesh/",
+      "verification_status": "conflict",
+      "metadata": {
+        "conflicts": [
+          {
+            "entity": "ShivAdya Resort",
+            "new_value": "Karjan village",
+            "belief_value": "Homestays in Manali: 23",
+            "resolution_needed": true
+          }
+        ]
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "02b632a8-2c96-47dc-adab-3a074371d6b2",
+      "timestamp": "2026-01-30T03:42:05.042671",
+      "content": "ShivAdya Resort: $9,850* including breakfast",
+      "provenance": "https://www.cntraveller.in/story/manali-homestays-luxury-resorts-stay-getaways-himachal-pradesh/",
+      "verification_status": "conflict",
+      "metadata": {
+        "conflicts": [
+          {
+            "entity": "Homestays in Manali",
+            "new_value": "ShivAdya Resort: $9,850* including breakfast",
+            "belief_value": "Homestays in Manali: 23",
+            "resolution_needed": true
+          },
+          {
+            "entity": "Number of Reviews for Homestays in Manali",
+            "new_value": "",
+            "belief_value": "165",
+            "resolution_needed": true
+          },
+          {
+            "entity": "Weekend Avg. Price for Homestays in Manali",
+            "new_value": "$9,850* including breakfast (Weekend)",
+            "belief_value": "$33",
+            "resolution_needed": true
+          }
+        ]
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "75e1b14b-739d-4092-848e-557cef7131d3",
+      "timestamp": "2026-01-30T03:42:21.523543",
+      "content": "The Himalayan Castle Resort: Victorian and gothic-style architecture",
+      "provenance": "https://www.cntraveller.in/story/manali-homestays-luxury-resorts-stay-getaways-himachal-pradesh/",
+      "verification_status": "conflict",
+      "metadata": {
+        "conflicts": [
+          {
+            "entity": "Homestays in Manali",
+            "new_value": "The Himalayan Castle Resort",
+            "belief_value": "23",
+            "resolution_needed": true
+          },
+          {
+            "entity": "Number of Reviews for Homestays in Manali",
+            "new_value": "The Himalayan Castle Resort",
+            "belief_value": "165",
+            "resolution_needed": true
+          },
+          {
+            "entity": "Weekend Avg. Price for Homestays in Manali",
+            "new_value": "The Himalayan Castle Resort",
+            "belief_value": "$33",
+            "resolution_needed": true
+          },
+          {
+            "entity": "Weekday Avg. Price for Homestays in Manali",
+            "new_value": "The Himalayan Castle Resort",
+            "belief_value": "$32",
+            "resolution_needed": true
+          }
+        ]
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "4d85e26f-fe1b-46ac-8e2f-8d6b528a40f0",
+      "timestamp": "2026-01-30T03:42:29.416165",
+      "content": "The Himalayan Castle Resort: 2,000 metres elevation",
+      "provenance": "https://www.cntraveller.in/story/manali-homestays-luxury-resorts-stay-getaways-himachal-pradesh/",
+      "verification_status": "conflict",
+      "metadata": {
+        "conflicts": [
+          {
+            "entity": "Homestays in Manali",
+            "new_value": "2,000 metres elevation",
+            "belief_value": "23",
+            "resolution_needed": false
+          },
+          {
+            "entity": "Number of Reviews for Homestays in Manali",
+            "new_value": null,
+            "belief_value": "165",
+            "resolution_needed": true
+          }
+        ]
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "6c465b86-0ca0-4430-a549-b783648cfb27",
+      "timestamp": "2026-01-30T03:42:39.178378",
+      "content": "The Himalayan Castle Resort: $7,499*",
+      "provenance": "https://www.cntraveller.in/story/manali-homestays-luxury-resorts-stay-getaways-himachal-pradesh/",
+      "verification_status": "conflict",
+      "metadata": {
+        "conflicts": [
+          {
+            "entity": "Homestays in Manali",
+            "new_value": "The Himalayan Castle Resort",
+            "belief_value": "23",
+            "resolution_needed": false
+          },
+          {
+            "entity": "Number of Reviews for Homestays in Manali",
+            "new_value": "The Himalayan Castle Resort",
+            "belief_value": "165",
+            "resolution_needed": true
+          },
+          {
+            "entity": "Weekend Avg. Price for Homestays in Manali",
+            "new_value": "$7,499*",
+            "belief_value": "$33",
+            "resolution_needed": true
+          },
+          {
+            "entity": "Weekday Avg. Price for Homestays in Manali",
+            "new_value": "$7,499*",
+            "belief_value": "$32",
+            "resolution_needed": true
+          }
+        ]
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "a0a3210b-4dec-4bda-b821-0b89a8a98d53",
+      "timestamp": "2026-01-30T03:42:45.140552",
+      "content": "Tree of Life Eila Art Hotel: Deodar forests of Naggar",
+      "provenance": "https://www.cntraveller.in/story/manali-homestays-luxury-resorts-stay-getaways-himachal-pradesh/",
+      "verification_status": "conflict",
+      "metadata": {
+        "conflicts": [
+          {
+            "entity": "Tree of Life Eila Art Hotel",
+            "new_value": "Deodar forests of Naggar",
+            "belief_value": "Homestays in Manali: 23",
+            "resolution_needed": false
+          },
+          {
+            "entity": "Tree of Life Eila Art Hotel",
+            "new_value": null,
+            "belief_value": "Number of Reviews for Homestays in Manali: 165",
+            "resolution_needed": true
+          }
+        ]
+      },
+      "confidence": 1.0
+    }
+  ]
+}

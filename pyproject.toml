@@ -1,0 +1,29 @@
+[project]
+name = "bmad_new_project"
+version = "0.1.0"
+description = "Persistent, Goal-Directed Local Assistant"
+authors = [
+    { name = "Ishu.guptathoughtworks.com" }
+]
+dependencies = [
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "playwright>=1.30.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["agents*", "memory*", "tools*"]
+exclude = ["static*", "Users*", "tests*", "docs*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

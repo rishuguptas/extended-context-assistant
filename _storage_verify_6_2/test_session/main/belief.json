@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "cea80a8a-eaa4-493c-aa29-deca0b1fb600",
+      "timestamp": "2026-01-15T14:12:21.589698",
+      "content": "Revenue is $50M",
+      "provenance": "Execution Result of Task: Parse Q1 Data\n[RESULT]: Revenue is $50M",
+      "verification_status": "verified",
+      "metadata": {},
+      "confidence": 1.0
+    }
+  ]
+}

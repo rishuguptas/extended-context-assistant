@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "ae8aad35-7a9f-4cbb-a3e9-033f30e18978",
+      "timestamp": "2026-01-29T17:46:14.305309",
+      "content": "budget: 5000",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {
+        "source": "test_data/rules.json",
+        "key": "budget",
+        "type": "DocumentIndex"
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "475a6b23-7cca-4932-96a7-e5a7a4acdc71",
+      "timestamp": "2026-01-29T17:46:14.305378",
+      "content": "currency: \"USD\"",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {
+        "source": "test_data/rules.json",
+        "key": "currency",
+        "type": "DocumentIndex"
+      },
+      "confidence": 1.0
+    },
+    {
+      "id": "b089d355-324c-42b7-a566-f9755d6535c6",
+      "timestamp": "2026-01-29T17:46:14.306086",
+      "content": "Transaction: $3000 spent on cloud hosting.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {
+        "source": "test_data/expenses.md",
+        "chunk_id": 0,
+        "type": "DocumentIndex"
+      },
+      "confidence": 1.0
+    }
+  ]
+}

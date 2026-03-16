@@ -1,0 +1,48 @@
+
+>>> RUNNING SCENARIO: RLM-BB-01 - What downstream service is responsible for conveyancing?
+System: Executing deep_history_search for 'What downstream service is responsible for conveyancing?'...
+System: Found 67 candidate messages. Extracting facts...
+FINAL ANSWER: The downstream service responsible for conveyancing is Optima.
+RESULT: ✅ PASS
+
+>>> RUNNING SCENARIO: RLM-BB-02 - What are the output rules for 'MODE B' implementation?
+System: Executing deep_history_search for 'What are the output rules for 'MODE B' implementation?'...
+System: Found 64 candidate messages. Extracting facts...
+FINAL ANSWER: Based on the historical findings, there are multiple inferences about the output rules for "MODE B" implementation. However, to provide a concise answer:
+
+For MODE B, which corresponds to the OPTIMA route with PEXA eligibility and a valid property/payment present, the output rule is:
+
+* The response will include the Workspace ID (201).
+
+This answer is based on Result 9 from assistant, which provides a clear table-based definition of the output rules for 'MODE B' implementation.
+RESULT: ❌ FAIL
+
+>>> RUNNING SCENARIO: RLM-BB-03 - What is the stated target P95 end-to-end latency?
+System: Executing deep_history_search for 'What is the stated target P95 end-to-end latency?'...
+System: Found 64 candidate messages. Extracting facts...
+FINAL ANSWER: According to our historical findings, the stated target P95 end-to-end latency is ≤ 3s. This finding comes from multiple sources:
+
+* Result 4 from assistant: "...p95 latency ≤ 3s."
+* Result 6 from assistant: ≤ 3s
+* Result 7 from assistant: ≤ 3s
+* Result 9 from assistant: ≤ 3s for (instruction → WS create → forward to Optima → ack) (as per N.9 & N.10).
+
+All of these findings confirm that the target P95 end-to-end latency is indeed 3 seconds or less.
+RESULT: ✅ PASS
+
+>>> RUNNING SCENARIO: RLM-BB-04 - Identify the four spec layers defined in the operating model.
+System: Executing deep_history_search for 'Identify the four spec layers defined in the operating model.'...
+System: Found 66 candidate messages. Extracting facts...
+FINAL ANSWER: Based on the historical findings provided, specifically Result 9 from assistant, the four spec layers defined in the operating model are:
+
+1. **As-is behaviors**: Refers to the current existing behaviors.
+2. **To-be behaviors**: Defines the new desired behaviors that will be implemented with the new system or changes.
+3. **Acceptance criteria**: Specifies what is expected of the system or change in order to consider it a success.
+4. **Implementation details**: Outlines the specific steps, technologies, and resources required to implement the change or new system.
+
+Note: These four layers are also referred to as the "INVEST" framework.
+RESULT: ❌ FAIL
+
+==================================================
+BLACK-BOX RLM TEST SUMMARY: 2/4 Passed
+==================================================

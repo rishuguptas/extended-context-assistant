@@ -1,0 +1,371 @@
+🧪 Running BMAD Quality Gate...
+[1m============================= test session starts ==============================[0m
+platform darwin -- Python 3.9.13, pytest-8.4.2, pluggy-1.6.0 -- /Users/ishu.guptathoughtworks.com/opt/anaconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/ishu.guptathoughtworks.com/IdeaProjects/bmad_new_project
+configfile: pytest.ini
+plugins: anyio-4.12.1, mock-3.15.1, asyncio-1.2.0, timeout-2.4.0, Faker-37.12.0, cov-7.0.0
+asyncio: mode=auto, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+[1mcollecting ... [0mcollected 73 items
+
+tests/unit/test_citation_manager.py::test_citation_manager_registration [32mPASSED[0m[32m [  1%][0m
+tests/unit/test_citation_manager.py::test_source_map_rendering [32mPASSED[0m[32m    [  2%][0m
+tests/unit/test_citation_manager.py::test_references_rendering [32mPASSED[0m[32m    [  4%][0m
+tests/unit/test_intelligence_manager.py::test_process_raw_content [32mPASSED[0m[32m [  5%][0m
+tests/unit/test_intelligence_manager.py::test_distill_facts_json_cleanup [32mPASSED[0m[32m [  6%][0m
+tests/unit/test_intelligence_manager.py::test_resolve_conflicts [32mPASSED[0m[32m   [  8%][0m
+tests/unit/test_intelligence_manager.py::test_promote_facts [32mPASSED[0m[32m       [  9%][0m
+tests/unit/test_intelligence_manager.py::test_history_distillation [32mPASSED[0m[32m [ 10%][0m
+tests/unit/test_intelligence_manager.py::test_chunking [32mPASSED[0m[32m            [ 12%][0m
+tests/unit/test_llm_client_base.py::test_chat_simple_response [32mPASSED[0m[32m     [ 13%][0m
+tests/unit/test_llm_client_base.py::test_chat_tool_call_parsing [32mPASSED[0m[32m   [ 15%][0m
+tests/unit/test_llm_client_base.py::test_chat_error_handling [32mPASSED[0m[32m      [ 16%][0m
+tests/unit/test_manus_agent_integrated.py::test_chat_simple_loop [32mPASSED[0m[32m  [ 17%][0m
+tests/unit/test_manus_agent_integrated.py::test_chat_with_tool_call [32mPASSED[0m[32m [ 19%][0m
+tests/unit/test_manus_agent_integrated.py::test_chat_steering_logic [32mPASSED[0m[32m [ 20%][0m
+tests/unit/test_manus_agent_integrated.py::test_chat_smart_retry [32mPASSED[0m[32m  [ 21%][0m
+tests/unit/test_manus_agent_integrated.py::test_consolidate_discoveries [32mPASSED[0m[32m [ 23%][0m
+tests/unit/test_manus_agent_integrated.py::test_chat_error_resilience [32mPASSED[0m[32m [ 24%][0m
+tests/unit/test_manus_agent_integrated.py::test_chat_max_turns_timeout [32mPASSED[0m[32m [ 26%][0m
+tests/unit/test_manus_agent_integrated.py::test_register_citation_sources [32mPASSED[0m[32m [ 27%][0m
+tests/unit/test_memory_engine_advanced.py::test_engine_config_loading [32mPASSED[0m[32m [ 28%][0m
+tests/unit/test_memory_engine_advanced.py::test_engine_index_file [32mPASSED[0m[32m [ 30%][0m
+tests/unit/test_memory_engine_advanced.py::test_engine_switch_thread [32mPASSED[0m[32m [ 31%][0m
+tests/unit/test_memory_engine_advanced.py::test_engine_purge_history [32mPASSED[0m[32m [ 32%][0m
+tests/unit/test_memory_engine_advanced.py::test_process_turn_compound_rules [32mPASSED[0m[32m [ 34%][0m
+tests/unit/test_memory_engine_advanced.py::test_process_turn_anti_pattern_rejection [32mPASSED[0m[32m [ 35%][0m
+tests/unit/test_memory_engine_advanced.py::test_process_turn_belief_categorization [32mPASSED[0m[32m [ 36%][0m
+tests/unit/test_memory_engine_advanced.py::test_update_task_status_with_promotion [32mPASSED[0m[32m [ 38%][0m
+tests/unit/test_memory_engine_advanced.py::test_state_of_play_summary [32mPASSED[0m[32m [ 39%][0m
+tests/unit/test_memory_engine_advanced.py::test_rolling_summary_trigger [32mPASSED[0m[32m [ 41%][0m
+tests/unit/test_memory_engine_core.py::test_process_turn_intent_extraction [32mPASSED[0m[32m [ 42%][0m
+tests/unit/test_memory_engine_core.py::test_deterministic_meta_intent_fallback [32mPASSED[0m[32m [ 43%][0m
+tests/unit/test_memory_engine_core.py::test_get_contextual_prompt_prefix [32mPASSED[0m[32m [ 45%][0m
+tests/unit/test_memory_engine_core.py::test_clear_transient_history_context [32mPASSED[0m[32m [ 46%][0m
+tests/unit/test_plane_manager.py::test_plane_extraction_and_isolation [31mFAILED[0m[31m [ 47%][0m
+tests/unit/test_planning_service.py::test_generate_plan_with_rules [32mPASSED[0m[31m [ 49%][0m
+tests/unit/test_planning_service.py::test_generate_plan_research [32mPASSED[0m[31m  [ 50%][0m
+tests/unit/test_planning_service.py::test_generate_plan_calculate [32mPASSED[0m[31m [ 52%][0m
+tests/unit/test_planning_service.py::test_generate_plan_generic [32mPASSED[0m[31m   [ 53%][0m
+tests/unit/test_rlm_tools_comprehensive.py::test_get_tool_definitions [31mERROR[0m[31m [ 54%][0m
+tests/unit/test_rlm_tools_comprehensive.py::test_execute_query_planes [32mPASSED[0m[31m [ 56%][0m
+tests/unit/test_rlm_tools_comprehensive.py::test_execute_web_search [32mPASSED[0m[31m [ 57%][0m
+tests/unit/test_rlm_tools_comprehensive.py::test_execute_extract_web_content [32mPASSED[0m[31m [ 58%][0m
+tests/unit/test_rlm_tools_comprehensive.py::test_execute_deep_history_search [32mPASSED[0m[31m [ 60%][0m
+tests/unit/test_rlm_tools_comprehensive.py::test_tool_not_found [32mPASSED[0m[31m   [ 61%][0m
+tests/unit/test_server_unit.py::test_get_state [32mPASSED[0m[31m                    [ 63%][0m
+tests/unit/test_server_unit.py::test_chat_endpoint [32mPASSED[0m[31m                [ 64%][0m
+tests/unit/test_server_unit.py::test_list_threads [32mPASSED[0m[31m                 [ 65%][0m
+tests/unit/test_server_unit.py::test_create_thread [32mPASSED[0m[31m                [ 67%][0m
+tests/unit/test_server_unit.py::test_delete_thread [32mPASSED[0m[31m                [ 68%][0m
+tests/unit/test_server_unit.py::test_delete_main_thread_fails [32mPASSED[0m[31m     [ 69%][0m
+tests/unit/test_server_unit.py::test_get_config [32mPASSED[0m[31m                   [ 71%][0m
+tests/unit/test_server_unit.py::test_update_config [32mPASSED[0m[31m                [ 72%][0m
+tests/unit/test_simple_extractor.py::test_intent_classification_logic [32mPASSED[0m[31m [ 73%][0m
+tests/unit/test_simple_extractor.py::test_simple_extraction_rules [32mPASSED[0m[31m [ 75%][0m
+tests/unit/test_simple_extractor.py::test_simple_extraction_beliefs_tasks [32mPASSED[0m[31m [ 76%][0m
+tests/unit/test_simple_extractor.py::test_simple_extraction_csv_belief [32mPASSED[0m[31m [ 78%][0m
+tests/unit/test_story_7_1.py::TestTavilyImplementation::test_search_manager_async [32mPASSED[0m[31m [ 79%][0m
+tests/unit/test_story_7_1.py::TestTavilyImplementation::test_tavily_extract_exists [32mPASSED[0m[31m [ 80%][0m
+tests/unit/test_story_7_1.py::TestTavilyImplementation::test_tavily_search_real [32mPASSED[0m[31m [ 82%][0m
+tests/unit/test_story_7_3.py::test_vector_buffer_similarity [32mPASSED[0m[31m       [ 83%][0m
+tests/unit/test_story_7_3.py::test_intelligence_manager_chunking [32mPASSED[0m[31m  [ 84%][0m
+tests/unit/test_story_7_3.py::test_intelligence_manager_distillation_real [32mPASSED[0m[31m [ 86%][0m
+tests/unit/test_story_7_3.py::test_conflict_resolution [32mPASSED[0m[31m            [ 87%][0m
+tests/unit/test_vector_buffer_advanced.py::test_vector_buffer_add_and_query [31mFAILED[0m[31m [ 89%][0m
+tests/unit/test_vector_buffer_advanced.py::test_vector_buffer_empty_search [32mPASSED[0m[31m [ 90%][0m
+tests/unit/test_vector_buffer_advanced.py::test_vector_buffer_clear [32mPASSED[0m[31m [ 91%][0m
+tests/unit/test_vector_buffer_advanced.py::test_vector_buffer_no_embedding_fallback [32mPASSED[0m[31m [ 93%][0m
+tests/unit/test_vector_buffer_advanced.py::test_similarity_search_math [32mPASSED[0m[31m [ 94%][0m
+tests/integration/test_archive_retrieval.py::test_archive_search_hit [32mPASSED[0m[31m [ 95%][0m
+tests/integration/test_archive_retrieval.py::test_archive_search_miss [32mPASSED[0m[31m [ 97%][0m
+tests/integration/test_archive_retrieval.py::test_archive_search_no_file [32mPASSED[0m[31m [ 98%][0m
+tests/integration/test_archive_retrieval.py::test_archive_search_invalid_query [32mPASSED[0m[31m [100%][0m/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/coverage/inorout.py:537: CoverageWarning: Module server was previously imported, but not measured (module-not-measured); see https://coverage.readthedocs.io/en/7.10.7/messages.html#warning-module-not-measured
+  self.warn(msg, slug="module-not-measured")
+
+
+==================================== ERRORS ====================================
+[31m[1m_________________ ERROR at setup of test_get_tool_definitions __________________[0m
+  + Exception Group Traceback (most recent call last):
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/runner.py", line 344, in from_call
+  |     result: TResult | None = func()
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/runner.py", line 246, in <lambda>
+  |     lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+  |     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  |     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 167, in _multicall
+  |     raise exception
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 139, in _multicall
+  |     teardown.throw(exception)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/logging.py", line 843, in pytest_runtest_setup
+  |     yield
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 139, in _multicall
+  |     teardown.throw(exception)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/capture.py", line 895, in pytest_runtest_setup
+  |     return (yield)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+  |     res = hook_impl.function(*args)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 153, in pytest_runtest_setup
+  |     collect_unraisable(item.config)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 81, in collect_unraisable
+  |     raise ExceptionGroup("multiple unraisable exception warnings", errors)
+  | exceptiongroup.ExceptionGroup: multiple unraisable exception warnings (2 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/unittest/mock.py", line 2058, in _mock_set_magics
+    |     setattr(_type, entry, MagicProxy(entry, self))
+    | ResourceWarning: unclosed <socket.socket fd=20, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 52909), raddr=('127.0.0.1', 11434)>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <socket.socket fd=20, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 52909), raddr=('127.0.0.1', 11434)>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/asyncio/selector_events.py", line 702, in __del__
+    |     _warn(f"unclosed transport {self!r}", ResourceWarning, source=self)
+    | ResourceWarning: unclosed transport <_SelectorSocketTransport fd=20>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <function _SelectorTransport.__del__ at 0x7fc4c86e3e50>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +------------------------------------
+=================================== FAILURES ===================================
+[31m[1m_____________________ test_plane_extraction_and_isolation ______________________[0m
+[1m[31mtests/unit/test_plane_manager.py[0m:28: in test_plane_extraction_and_isolation
+    [0m[94massert[39;49;00m [96mlen[39;49;00m(snapshot[PlaneType.RULE]) == [94m1[39;49;00m[90m[39;49;00m
+[1m[31mE   AssertionError: assert 3 == 1[0m
+[1m[31mE    +  where 3 = len([RuleEntry(id='d1bac69e-c381-4fcc-a3a2-eaafdfdef685', timestamp=datetime.datetime(2026, 1, 29, 18, 14, 27, 254600), content='budget: 5000 dollars', provenance='help me find accommodation under $5000 in Manali. working with a CSV file. calculate total revenue.', verification_status=<VerificationStatus.FAILED: 'failed'>, metadata={'class': 'budget'}, scope='global'), RuleEntry(id='ef6c4885-07d3-440f-a773-49d801267970', timestamp=datetime.datetime(2026, 1, 29, 18, 14, 27, 256003), content='location: Manali', provenance='help me find accommodation under $5000 in Manali. working with a CSV file. calculate total revenue.', verification_status=<VerificationStatus.FAILED: 'failed'>, metadata={'class': 'location'}, scope='global'), RuleEntry(id='ff245dcd-4b8d-4284-acaa-23214275a42a', timestamp=datetime.datetime(2026, 1, 29, 18, 14, 27, 256607), content='file_type: csv', provenance='help me find accommodation under $5000 in Manali. working with a CSV file. calculate total revenue.', verification_status=<VerificationStatus.FAILED: 'failed'>, metadata={'class': 'file_type'}, scope='global')])[0m
+[31m[1m_______________________ test_vector_buffer_add_and_query _______________________[0m
+  + Exception Group Traceback (most recent call last):
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/runner.py", line 344, in from_call
+  |     result: TResult | None = func()
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/runner.py", line 246, in <lambda>
+  |     lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+  |     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  |     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 167, in _multicall
+  |     raise exception
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 139, in _multicall
+  |     teardown.throw(exception)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/logging.py", line 850, in pytest_runtest_call
+  |     yield
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 139, in _multicall
+  |     teardown.throw(exception)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 53, in run_old_style_hookwrapper
+  |     return result.get_result()
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_result.py", line 103, in get_result
+  |     raise exc.with_traceback(tb)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+  |     res = yield
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 139, in _multicall
+  |     teardown.throw(exception)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/capture.py", line 900, in pytest_runtest_call
+  |     return (yield)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 139, in _multicall
+  |     teardown.throw(exception)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 53, in run_old_style_hookwrapper
+  |     return result.get_result()
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_result.py", line 103, in get_result
+  |     raise exc.with_traceback(tb)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+  |     res = yield
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 139, in _multicall
+  |     teardown.throw(exception)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/skipping.py", line 263, in pytest_runtest_call
+  |     return (yield)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+  |     res = hook_impl.function(*args)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 158, in pytest_runtest_call
+  |     collect_unraisable(item.config)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 81, in collect_unraisable
+  |     raise ExceptionGroup("multiple unraisable exception warnings", errors)
+  | exceptiongroup.ExceptionGroup: multiple unraisable exception warnings (4 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/asyncio/selector_events.py", line 702, in __del__
+    |     _warn(f"unclosed transport {self!r}", ResourceWarning, source=self)
+    | ResourceWarning: unclosed transport <_SelectorSocketTransport fd=22>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <function _SelectorTransport.__del__ at 0x7fc4c86e3e50>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/unittest/mock.py", line 2058, in _mock_set_magics
+    |     setattr(_type, entry, MagicProxy(entry, self))
+    | ResourceWarning: unclosed <socket.socket fd=22, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 52916), raddr=('127.0.0.1', 11434)>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <socket.socket fd=22, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 52916), raddr=('127.0.0.1', 11434)>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +---------------- 3 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/unittest/mock.py", line 2058, in _mock_set_magics
+    |     setattr(_type, entry, MagicProxy(entry, self))
+    | ResourceWarning: unclosed <socket.socket fd=21, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 52914), raddr=('127.0.0.1', 11434)>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <socket.socket fd=21, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=6, laddr=('127.0.0.1', 52914), raddr=('127.0.0.1', 11434)>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +---------------- 4 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/asyncio/selector_events.py", line 702, in __del__
+    |     _warn(f"unclosed transport {self!r}", ResourceWarning, source=self)
+    | ResourceWarning: unclosed transport <_SelectorSocketTransport fd=21>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <function _SelectorTransport.__del__ at 0x7fc4c86e3e50>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +------------------------------------
+  + Exception Group Traceback (most recent call last):
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+  |     return _run_code(code, main_globals, None,
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/runpy.py", line 87, in _run_code
+  |     exec(code, run_globals)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pytest/__main__.py", line 9, in <module>
+  |     raise SystemExit(pytest.console_main())
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/config/__init__.py", line 201, in console_main
+  |     code = main()
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/config/__init__.py", line 175, in main
+  |     ret: ExitCode | int = config.hook.pytest_cmdline_main(config=config)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+  |     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+  |     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+  |     res = hook_impl.function(*args)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+  |     res = hook_impl.function(*args)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/main.py", line 336, in pytest_cmdline_main
+  |     return wrap_session(config, _main)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/main.py", line 289, in wrap_session
+  |     session.exitstatus = doit(config, session) or 0
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/config/__init__.py", line 1131, in _ensure_unconfigure
+  |     self._cleanup_stack.close()
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/contextlib.py", line 540, in close
+  |     self.__exit__(None, None, None)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/contextlib.py", line 532, in __exit__
+  |     raise exc_details[1]
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/contextlib.py", line 517, in __exit__
+  |     if cb(*exc_details):
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/contextlib.py", line 405, in _exit_wrapper
+  |     callback(*args, **kwds)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 95, in cleanup
+  |     collect_unraisable(config)
+  |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 81, in collect_unraisable
+  |     raise ExceptionGroup("multiple unraisable exception warnings", errors)
+  | exceptiongroup.ExceptionGroup: multiple unraisable exception warnings (3 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/ast.py", line 50, in parse
+    |     return compile(source, filename, mode, flags,
+    | ResourceWarning: unclosed <socket.socket fd=14, family=AddressFamily.AF_UNIX, type=SocketKind.SOCK_STREAM, proto=0>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <socket.socket fd=14, family=AddressFamily.AF_UNIX, type=SocketKind.SOCK_STREAM, proto=0>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/ast.py", line 50, in parse
+    |     return compile(source, filename, mode, flags,
+    | ResourceWarning: unclosed <socket.socket fd=13, family=AddressFamily.AF_UNIX, type=SocketKind.SOCK_STREAM, proto=0>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <socket.socket fd=13, family=AddressFamily.AF_UNIX, type=SocketKind.SOCK_STREAM, proto=0>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +---------------- 3 ----------------
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/asyncio/base_events.py", line 686, in __del__
+    |     _warn(f"unclosed event loop {self!r}", ResourceWarning, source=self)
+    | ResourceWarning: unclosed event loop <_UnixSelectorEventLoop running=False closed=False debug=False>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/site-packages/_pytest/unraisableexception.py", line 67, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored in: <function BaseEventLoop.__del__ at 0x7fc4f82f6550>
+    | Enable tracemalloc to get traceback where the object was allocated.
+    | See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    +------------------------------------
+- generated xml file: /Users/ishu.guptathoughtworks.com/IdeaProjects/bmad_new_project/test-results/junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.9.13-final-0 _______________
+
+Name                             Stmts   Miss  Cover   Missing
+--------------------------------------------------------------
+agents/baseline_engine.py           19      5    74%   21-22, 27, 30-31
+agents/citation_manager.py          37      6    84%   22, 35, 43, 65-67
+agents/llm_client.py                55     10    82%   45-46, 53-58, 74-76, 86-87
+agents/manus_agent.py              164     23    86%   33-34, 44-60, 188-191, 298, 302, 310, 318, 322, 329
+agents/planning_service.py          19      0   100%
+memory/archive_searcher.py          42      3    93%   71-73
+memory/context_util.py              28      7    75%   19-23, 26, 40
+memory/cove_auditor.py              47      9    81%   16, 40-42, 48, 64, 71, 80-81
+memory/document_processor.py        44     33    25%   11-21, 24-40, 43-68, 71-86
+memory/engine.py                   212     22    90%   59-60, 97-98, 165-166, 170, 176-177, 218-219, 255-256, 262, 277, 285-286, 301, 324-327, 337-339
+memory/extractor.py                 48      3    94%   42-43, 60
+memory/intelligence_manager.py     103     19    82%   93, 95-97, 104, 125, 131, 134-136, 159-160, 191-193, 200, 224-226
+memory/plane_manager.py             47      7    85%   32-35, 52, 65-66
+memory/rlm_protocol.py              17      8    53%   14-20, 29, 33
+memory/schemas.py                   53      0   100%
+memory/semantic_extractor.py        54     30    44%   76-77, 95, 97, 104, 113-116, 124-154
+memory/summarizer.py                21     14    33%   14-30, 33-34
+memory/vector_buffer.py             46      1    98%   26
+server.py                          191     53    72%   50-57, 60-61, 83, 101, 152-153, 157-171, 179-180, 184-192, 196-201, 208, 220, 238, 252-261, 275, 280, 283-285, 306, 309
+tools/extraction_provider.py        25     14    44%   13, 19-37
+tools/rlm_tools.py                 107     17    84%   25, 118-119, 135-140, 165, 168-169, 184-191, 194, 199
+tools/search_provider.py            49      7    86%   18, 47, 51, 70-74
+--------------------------------------------------------------
+TOTAL                             1428    291    80%
+Coverage HTML written to dir test-results/coverage
+[32mRequired test coverage of 50% reached. Total coverage: 79.62%
+[0m[36m[1m=========================== short test summary info ============================[0m
+[31mFAILED[0m tests/unit/test_plane_manager.py::[1mtest_plane_extraction_and_isolation[0m - AssertionError: assert 3 == 1
+[31mFAILED[0m tests/unit/test_vector_buffer_advanced.py::[1mtest_vector_buffer_add_and_query[0m - exceptiongroup.ExceptionGroup: multiple unraisable exception warnings (4 su...
+[31mERROR[0m tests/unit/test_rlm_tools_comprehensive.py::[1mtest_get_tool_definitions[0m - exceptiongroup.ExceptionGroup: multiple unraisable exception warnings (2 su...
+[31m==================== [31m[1m2 failed[0m, [32m70 passed[0m, [31m[1m1 error[0m[31m in 16.00s[0m[31m ====================[0m

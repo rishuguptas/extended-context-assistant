@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMAD | Memory Interface</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="clean-slate">
+    <!-- Cumulative Savings Ribbon -->
+    <div id="global-savings-ribbon" class="savings-ribbon">
+        <span class="label">Total Context Savings:</span>
+        <span id="cumulative-savings-value" class="value">$0.000</span>
+    </div>
+
+    <div class="app-container">
+        <!-- Persistent Header -->
+        <header class="app-header">
+            <div class="brand">
+                <h1>Smart Assistant</h1>
+            </div>
+
+            <!-- Global Context Metrics -->
+            <div id="header-metrics" class="header-metrics">
+                <div class="metric-item">
+                    <span class="label">Internal:</span>
+                    <span id="metric-internal" class="value">0</span>
+                </div>
+                <div class="metric-item">
+                    <span class="label">External:</span>
+                    <span id="metric-external" class="value">0 / 0</span>
+                </div>
+                <div class="metric-item highlight">
+                    <span class="label">Saved:</span>
+                    <span id="metric-savings" class="value">$0.00</span>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button id="settings-trigger" title="System Control Panel" onclick="toggleSettings(true)">
+                    <span class="icon">⚙️</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-layout">
+            <!-- Left Sidebar: Conversations -->
+            <aside id="sidebar" class="sidebar" data-testid="thread-sidebar">
+                <div class="sidebar-header">
+                    <button id="new-thread-btn" class="primary-btn" data-testid="new-thread-button">+ New
+                        Thread</button>
+                </div>
+                <div class="sidebar-search">
+                    <input type="text" id="thread-search" placeholder="Search threads..." data-testid="thread-search">
+                </div>
+                <nav id="thread-list" class="thread-list" data-testid="thread-list">
+                    <!-- Populated by JS -->
+                </nav>
+            </aside>
+
+            <!-- Center Column: Chat -->
+            <section class="chat-section">
+                <div id="chat-messages" class="message-area">
+                    <!-- Message bubbles with [View Trace], timestamps and latency will be here -->
+                </div>
+
+                <div id="thinking-status" class="thinking-status hidden">
+                    <span class="status-icon">🔄</span>
+                    <span id="status-text">Thinking...</span>
+                </div>
+
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <label for="file-upload" class="attachment-btn" title="Attach file">
+                            <span class="icon">📎</span>
+                            <input type="file" id="file-upload" hidden>
+                        </label>
+                        <input type="text" id="user-input" placeholder="Type a message..." data-testid="chat-input"
+                            autofocus>
+                        <button id="send-btn" class="send-btn" data-testid="send-button">
+                            <span class="icon">➤</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Sidebar: 4-Plane Memory Accordion -->
+            <aside id="memory-sidebar" class="memory-sidebar">
+                <div class="sidebar-title">4-Plane Memory</div>
+
+                <div class="accordion">
+                    <details open data-testid="rule-plane">
+                        <summary>Rule Plane <span id="count-rule" class="count">(0)</span></summary>
+                        <div id="rule-list" class="plane-list"></div>
+                    </details>
+
+                    <details>
+                        <summary>Belief Plane <span id="count-belief" class="count">(0)</span></summary>
+                        <div id="belief-list" class="plane-list"></div>
+                    </details>
+
+                    <details>
+                        <summary>Execution Plane <span id="count-execution" class="count">(0)</span></summary>
+                        <div id="execution-list" class="plane-list"></div>
+                    </details>
+
+                    <details>
+                        <summary>Conversation Plane <span id="count-conversation" class="count">(0)</span></summary>
+                        <div id="conversation-list" class="plane-list"></div>
+                    </details>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Modals / Popovers -->
+    <div id="provenance-popover" class="popover hidden">
+        <div class="popover-content">
+            <h4>Provenance Source</h4>
+            <div id="provenance-inner"></div>
+            <button class="close-btn"
+                onclick="document.getElementById('provenance-popover').classList.add('hidden')">Close</button>
+        </div>
+    </div>
+
+    <!-- Execution Observation Drawer -->
+    <div id="execution-drawer" class="drawer hidden">
+        <div class="drawer-header">
+            <h3>Live Observation Trace</h3>
+            <button class="close-btn" onclick="toggleDrawer(false)">×</button>
+        </div>
+        <div id="drawer-content" class="drawer-content">
+            <pre id="trace-log">Waiting for execution...</pre>
+        </div>
+    </div>
+
+    <!-- System Control Panel (Story 9.1) -->
+    <div id="settings-modal" class="popover hidden">
+        <div class="popover-content">
+            <div class="modal-header">
+                <h4>System Control Panel</h4>
+                <button class="close-btn" onclick="toggleSettings(false)">×</button>
+            </div>
+            <div id="settings-list" class="settings-list">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "3f3d1f0d-faab-4257-9705-6c7eb1a2158e",
+      "timestamp": "2026-01-17T11:08:54.169383",
+      "content": "I'm Manus, a persistent and goal-directed local assistant. I'm here to provide helpful and accurate information while respecting your preferences for succinct answers. How can I assist you today?",
+      "provenance": "Consolidated from tools: web_search",
+      "verification_status": "verified",
+      "metadata": {},
+      "confidence": 1.0
+    }
+  ]
+}

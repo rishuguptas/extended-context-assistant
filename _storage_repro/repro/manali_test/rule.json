@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "b68a57a3-21dc-4fe3-bfb7-1047459a8ec4",
+      "timestamp": "2026-01-30T03:40:16.550383",
+      "content": "preference:accommodation_type: homestays",
+      "provenance": "Search for the best homestays in Manali for January.",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "preference:accommodation_type"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "8f3be997-a459-4e39-9afe-de46fe897185",
+      "timestamp": "2026-01-30T03:40:16.554334",
+      "content": "city: Manali",
+      "provenance": "Search for the best homestays in Manali for January.",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "city"
+      },
+      "scope": "global"
+    },
+    {
+      "id": "c357ce71-7ce8-419d-8859-c2a5ba77b965",
+      "timestamp": "2026-01-30T03:40:16.554779",
+      "content": "dates: January",
+      "provenance": "Search for the best homestays in Manali for January.",
+      "verification_status": "failed",
+      "metadata": {
+        "class": "dates"
+      },
+      "scope": "global"
+    }
+  ]
+}

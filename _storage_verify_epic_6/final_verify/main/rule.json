@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "848c71ec-9ac5-445f-9d79-3f0ec4b2eb4a",
+      "timestamp": "2026-01-16T19:38:10.690402",
+      "content": "Always look for weather information when asked about travel or outdoors.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "scope": "global"
+    },
+    {
+      "id": "c40d5976-69cd-4153-af78-468e7f8847fe",
+      "timestamp": "2026-01-16T19:38:31.680152",
+      "content": "Always look for weather information when asked about travel or outdoors.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "scope": "global"
+    },
+    {
+      "id": "0337093c-658a-4a9c-909a-cc43cbef9c65",
+      "timestamp": "2026-01-16T19:38:46.956056",
+      "content": "Always look for weather information when asked about travel or outdoors.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "scope": "global"
+    },
+    {
+      "id": "a053ee0d-b6b7-48b5-93af-d8ac7cac7a0a",
+      "timestamp": "2026-01-16T19:39:05.082341",
+      "content": "Always look for weather information when asked about travel or outdoors.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "scope": "global"
+    },
+    {
+      "id": "c4069c70-7aba-4979-a9e6-a8e3620324b4",
+      "timestamp": "2026-01-16T19:39:24.796368",
+      "content": "Always look for weather information when asked about travel or outdoors.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "scope": "global"
+    },
+    {
+      "id": "88fd3633-e9cd-406a-93e6-1265a4d44e2c",
+      "timestamp": "2026-01-17T11:08:57.763269",
+      "content": "Always look for weather information when asked about travel or outdoors.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "scope": "global"
+    }
+  ]
+}

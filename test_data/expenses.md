@@ -1,0 +1,1 @@
+Transaction: $3000 spent on cloud hosting.

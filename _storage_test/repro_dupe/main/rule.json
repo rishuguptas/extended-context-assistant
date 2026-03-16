@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "14fcd843-086a-499c-a8a3-cbd49ca5ecac",
+      "timestamp": "2026-01-17T17:06:43.224875",
+      "content": ": always use 3-column layout.",
+      "provenance": "My rule is: always use 3-column layout.",
+      "verification_status": "verified",
+      "metadata": {},
+      "scope": "global"
+    },
+    {
+      "id": "3b7978ce-af7c-4b9c-a95a-fc85a37f7b2f",
+      "timestamp": "2026-01-17T17:06:43.228138",
+      "content": ": always use 3-column layout.",
+      "provenance": "My rule is: always use 3-column layout.",
+      "verification_status": "verified",
+      "metadata": {},
+      "scope": "global"
+    }
+  ]
+}

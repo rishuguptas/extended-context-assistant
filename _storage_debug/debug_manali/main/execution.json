@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "061ed723-4a4b-46f5-a731-8eb644460db1",
+      "timestamp": "2026-01-19T03:09:57.602153",
+      "content": "Search for homestays in Manali under 5000 per day for a family of 4 with kids aged 5 & 10, Jan 24-26\n[PLAN]:\nphase: CONSTRAINT_CHECK\nchecked_constraint: budget: <5000\nchecked_constraint: preference:style: quaint\nchecked_constraint: preference:homestay\nphase: EXECUTION_PLANNING\nstep: execute_task('Search for homestays in Manali under 5000 per day for a family of 4 with kids aged 5 & 10, Jan 24-26')\nstatus: READY_TO_EXECUTE",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {},
+      "status": "pending",
+      "goal": "Search for homestays in Manali under 5000 per day for a family of 4 with kids aged 5 & 10, Jan 24-26",
+      "plan": []
+    },
+    {
+      "id": "e6c5e949-733d-41da-9967-a9c83f39dcb0",
+      "timestamp": "2026-01-19T03:11:36.317862",
+      "content": "Search for accomodation under 5000 per day in Manali for family of 4 with kids aged 5 & 10, 24-26 January",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {},
+      "status": "pending",
+      "goal": "Search for accomodation under 5000 per day in Manali for family of 4 with kids aged 5 & 10, 24-26 January",
+      "plan": []
+    },
+    {
+      "id": "5948e842-3cb4-4e7c-8708-308f1753ce4f",
+      "timestamp": "2026-01-20T13:34:44.452559",
+      "content": "Find accommodation",
+      "provenance": "help me find an accomodation under 5000 per day for a family of 4 with kids aged 5 & 10, in Manali for the 24-26 January, I prefer homestays over hotels, preferably quaint",
+      "verification_status": "failed",
+      "metadata": {},
+      "status": "pending",
+      "goal": "Find accommodation",
+      "plan": []
+    }
+  ]
+}

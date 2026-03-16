@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "b459b806-7680-437d-ae39-6e0bb1badabc",
+      "timestamp": "2026-01-19T03:11:56.051048",
+      "content": "budget: 5000",
+      "provenance": "Consolidated from tools: web_search",
+      "verification_status": "verified",
+      "metadata": {},
+      "confidence": 1.0
+    }
+  ]
+}

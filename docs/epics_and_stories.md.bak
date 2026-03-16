@@ -1,0 +1,101 @@
+# Epics & Stories — Persistent, Goal-Directed Local Assistant (POC)
+
+## Epic 1 — Persistent Memory Foundation
+**Goal:** The assistant preserves long-running context with clear memory classes and provenance.
+
+**Stories**
+- As a user, I want conversational memory captured so past turns are available for context.
+- As a user, I want constraint memory (rules, preferences) stored and reused automatically.
+- As a user, I want factual memory stored with provenance so I can trust what the assistant believes.
+- As a user, I want task state tracked so I can pause and continue work.
+- As a user, I want to view, edit, or delete any memory item.
+
+---
+
+## Epic 2 — Automatic In‑Thread Context Use (RLM Baseline)
+**Goal:** The assistant automatically uses long‑term context inside the same conversation without manual resume.
+
+**Stories**
+- As a user, I want prior constraints applied in every new turn without re‑stating them.
+- As a user, I want the assistant to reference earlier decisions correctly.
+- As a user, I want rolling summaries to prevent token overflow.
+- As a user, I want attachments and uploaded docs to be used for context when relevant.
+
+---
+
+## Epic 3 — COVe Inference Checking
+**Goal:** Prevent hallucinations and unsafe inferences from polluting memory or driving actions.
+
+**Stories**
+- As a user, I want every derived number or claim to be checked before it is saved.
+- As a user, I want low‑confidence inferences marked as tentative and shown to me.
+- As a user, I want to approve, reject, or edit tentative inferences.
+- As a user, I want provenance displayed for any fact the assistant uses.
+
+---
+
+## Epic 4 — Trust & Transparency UX
+**Goal:** Users can see what the assistant knows and why.
+
+**Stories**
+- As a user, I want a memory viewer showing all memory classes.
+- As a user, I want to see why the assistant believes something (provenance).
+- As a user, I want to correct or delete incorrect memory.
+
+---
+
+## Epic 5 — Agentic Orchestration (OpenManus)
+**Goal:** Provide the execution brain that can decompose goals, coordinate tools, and manage multi-step workflows.
+
+**Stories**
+- As the system, I can decompose a user goal into ordered and parallel subtasks.
+- As the system, I can execute, retry, and recover from tool failures.
+- As the system, I can coordinate multiple skills to achieve one goal.
+- As the system, I can require human confirmation for side-effecting actions.
+
+---
+
+## Epic 6 — Skill: Research & Web Intelligence
+**Goal:** Enable web search, reading, extraction, and summarisation with COVe checks.
+
+**Stories**
+- As a user, I can ask the assistant to search the web and summarise findings.
+- As a user, I can get competitor or tool research with provenance.
+- As a user, I can convert web findings into a brief or presentation.
+
+---
+
+## Epic 7 — Skill: Data → Insight
+**Goal:** Turn uploaded data into metrics, charts, and dashboards.
+
+**Stories**
+- As a user, I can upload a CSV and get key metrics.
+- As a user, I can see charts and dashboards derived from my data.
+- As a user, I can trust derived numbers because COVe verifies them.
+
+---
+
+## Epic 8 — Skill: Documents & Presentations
+**Goal:** Generate reports, summaries, and slide decks from structured inputs.
+
+**Stories**
+- As a user, I can generate a slide deck from notes or data.
+- As a user, I can produce a structured report or brief.
+- As a user, I can revise and regenerate documents easily.
+
+---
+
+
+
+## Epic 6 — Governance & Safety
+**Goal:** Ensure predictable and safe behavior.
+
+**Stories**
+- As a user, I want an audit trail of memory changes.
+- As a user, I want the assistant to refuse unsafe or unverified actions.
+- As a stakeholder, I want acceptance tests for context retention and COVe accuracy.
+
+---
+
+# End of file
+

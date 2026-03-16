@@ -1,0 +1,36 @@
+ERROR:memory.semantic_extractor:Semantic Extraction Failed: asyncio.run() cannot be called from a running event loop
+/Users/ishu.guptathoughtworks.com/IdeaProjects/bmad_new_project/memory/semantic_extractor.py:79: RuntimeWarning: coroutine 'OllamaClient.chat' was never awaited
+  return {"intent": "GENERAL", "rules": [], "beliefs": [], "tasks": []}
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+INFO:agents.manus_agent:Manus Turn 1/10
+INFO:httpx:HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO:agents.manus_agent:Executing tool: search_archive with {'query': 'secret passphrase for the vault'}
+INFO:agents.manus_agent:Manus Turn 2/10
+INFO:httpx:HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+ERROR:memory.semantic_extractor:Semantic Extraction Failed: asyncio.run() cannot be called from a running event loop
+
+--- [VERIFY] STORY 1.7: DEEP HISTORY SEARCH ---
+Seeded deep fact: The secret passphrase for the vault is 'ALBATROSS-99'.
+User Query: What is the secret passphrase for the vault? Search your archives if you don't remember.
+Wait for Agent to reason and call search_archive...
+
+Agent Response: The current status of the secret passphrase for the vault is not available in my memory. However, I found a previous query about the same topic on January 18th, 2026, where the user asked the same question. According to my archived information, the answer provided at that time was 'ALBATROSS-99'. Unfortunately, I don't have any more up-to-date information on the secret passphrase for the vault.
+Execution Log: 
+INTENT IDENTIFIED: GENERAL
+Turn 1: Reasoning...
+Tool calls detected: ['search_archive']
+  - search_archive({'query': 'secret passphrase for the vault'}) -> {'status': 'success', 'results': [{'timestamp': '2023-01-01T00:00:00', 'role': 'user', 'content': "U...
+Turn 2: Reasoning...
+Final response generated.
+
+Fact promoted to Belief Plane: False
+Traceback (most recent call last):
+  File "/Users/ishu.guptathoughtworks.com/IdeaProjects/bmad_new_project/tests/verify_story_1_7_deep_search.py", line 69, in <module>
+    asyncio.run(test_deep_search_escape_hatch())
+  File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/Users/ishu.guptathoughtworks.com/opt/anaconda3/lib/python3.9/asyncio/base_events.py", line 647, in run_until_complete
+    return future.result()
+  File "/Users/ishu.guptathoughtworks.com/IdeaProjects/bmad_new_project/tests/verify_story_1_7_deep_search.py", line 64, in test_deep_search_escape_hatch
+    assert promoted, "Fact was not promoted to Belief Plane after retrieval."
+AssertionError: Fact was not promoted to Belief Plane after retrieval.

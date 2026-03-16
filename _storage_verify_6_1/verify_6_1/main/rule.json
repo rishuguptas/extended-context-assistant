@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "2564ab46-d286-4ff6-a291-8ff663d59199",
+      "timestamp": "2026-01-16T19:35:20.271067",
+      "content": "User prefers succinct answers.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "scope": "global"
+    },
+    {
+      "id": "10428f2d-c253-41e4-99d2-aeef8d3c8587",
+      "timestamp": "2026-01-17T11:08:47.639999",
+      "content": "User prefers succinct answers.",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "scope": "global"
+    }
+  ]
+}

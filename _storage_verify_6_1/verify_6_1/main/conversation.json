@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "4bbc5e22-3a52-4975-b63c-4d2d0ba5fb40",
+      "timestamp": "2026-01-16T19:35:20.272237",
+      "content": "Hello, who are you?",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "role": "user"
+    },
+    {
+      "id": "e143991f-4f05-4e7f-a46b-d7dce0fa879f",
+      "timestamp": "2026-01-17T11:08:47.640253",
+      "content": "Hello, who are you?",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "role": "user"
+    },
+    {
+      "id": "fa3a2fd5-01bb-48e7-9db4-22df1d323263",
+      "timestamp": "2026-01-17T11:08:54.168087",
+      "content": "I'm Manus, a persistent and goal-directed local assistant. I'm here to provide helpful and accurate information while respecting your preferences for succinct answers. How can I assist you today?",
+      "provenance": null,
+      "verification_status": "tentative",
+      "metadata": {},
+      "role": "assistant"
+    }
+  ]
+}

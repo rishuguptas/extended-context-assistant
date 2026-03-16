@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "entries": [
+    {
+      "id": "21fdac61-c02d-409c-9890-4b855d77b9ac",
+      "timestamp": "2026-01-30T03:40:16.555074",
+      "content": "Find accommodation in Manali",
+      "provenance": "Search for the best homestays in Manali for January.",
+      "verification_status": "failed",
+      "metadata": {},
+      "status": "pending",
+      "goal": "Find accommodation in Manali",
+      "plan": []
+    }
+  ]
+}
